@@ -1,0 +1,185 @@
+{
+  "meta": {
+    "created_utc": "2026-11-27T23:10:24.937409+00:00",
+    "solver": "admm",
+    "solver_config": {
+      "rho": 1.0,
+      "rho_mode": "auto",
+      "max_iter": 20000,
+      "tol": 1e-06
+    },
+    "paper": "ℓ1 Trend Filtering, Kim et al., SIAM Review 51(2), 2009"
+  },
+  "dataset": {
+    "name": "synthetic",
+    "n": 300,
+    "has_ground_truth": true,
+    "true_kink_count": 4,
+    "config": {
+      "type": "synthetic",
+      "n": 300,
+      "p": 0.99,
+      "sigma": 20.0,
+      "b": 0.5,
+      "seed": 0
+    }
+  },
+  "experiments": [
+    {
+      "lambda": 35000.0,
+      "l1": {
+        "fit_l2": 347.15307561,
+        "fit_linf": 77.48761453,
+        "relative_fit_error": 0.37459954,
+        "trend_rmse": 5.18733738,
+        "kink_count": 2,
+        "objective": 70105.71797442,
+        "kkt_max_violation": 2.04e-06,
+        "kink_precision": 0.0,
+        "kink_recall": 0.0
+      },
+      "runtime_l1_s": 2.096594,
+      "admm_iterations": 20000,
+      "hp_same_lambda": {
+        "fit_l2": 332.78026485,
+        "fit_linf": 74.86471196,
+        "relative_fit_error": 0.35909039,
+        "trend_rmse": 3.08856086,
+        "kink_count": 298,
+        "objective": 108217.72520934,
+        "kkt_max_violation": 0.99997441,
+        "kink_precision": 0.01342282,
+        "kink_recall": 1.0
+      },
+      "hp_matched_fit": {
+        "lambda_hp": 5559192.7053,
+        "fit_l2": 347.1530765,
+        "fit_linf": 75.74760398,
+        "relative_fit_error": 0.37459954,
+        "trend_rmse": 5.2549801,
+        "kink_count": 297,
+        "objective": 2216290.27148269,
+        "kkt_max_violation": 0.99999687,
+        "kink_precision": 0.01346801,
+        "kink_recall": 1.0
+      }
+    },
+    {
+      "lambda": 5000.0,
+      "l1": {
+        "fit_l2": 334.61914751,
+        "fit_linf": 72.84467311,
+        "relative_fit_error": 0.36107466,
+        "trend_rmse": 3.32492926,
+        "kink_count": 2,
+        "objective": 58460.38663638,
+        "kkt_max_violation": 9.6e-07,
+        "kink_precision": 0.0,
+        "kink_recall": 0.0
+      },
+      "runtime_l1_s": 0.624274,
+      "admm_iterations": 2100,
+      "hp_same_lambda": {
+        "fit_l2": 329.87476197,
+        "fit_linf": 74.37095883,
+        "relative_fit_error": 0.35595518,
+        "trend_rmse": 3.5822133,
+        "kink_count": 297,
+        "objective": 76424.95986206,
+        "kkt_max_violation": 0.9999136,
+        "kink_precision": 0.01346801,
+        "kink_recall": 1.0
+      },
+      "hp_matched_fit": {
+        "lambda_hp": 161319.5959,
+        "fit_l2": 334.61914751,
+        "fit_linf": 74.78763094,
+        "relative_fit_error": 0.36107466,
+        "trend_rmse": 3.17368254,
+        "kink_count": 298,
+        "objective": 189746.06772431,
+        "kkt_max_violation": 0.99997387,
+        "kink_precision": 0.01342282,
+        "kink_recall": 1.0
+      }
+    },
+    {
+      "lambda": 500.0,
+      "l1": {
+        "fit_l2": 331.88214341,
+        "fit_linf": 74.29209859,
+        "relative_fit_error": 0.35812126,
+        "trend_rmse": 3.4452989,
+        "kink_count": 7,
+        "objective": 55744.10089125,
+        "kkt_max_violation": 9.7e-07,
+        "kink_precision": 0.28571429,
+        "kink_recall": 0.5
+      },
+      "runtime_l1_s": 0.564198,
+      "admm_iterations": 1700,
+      "hp_same_lambda": {
+        "fit_l2": 326.106064,
+        "fit_linf": 75.28439499,
+        "relative_fit_error": 0.35188852,
+        "trend_rmse": 4.37591049,
+        "kink_count": 298,
+        "objective": 60354.8211015,
+        "kkt_max_violation": 0.99920859,
+        "kink_precision": 0.01342282,
+        "kink_recall": 1.0
+      },
+      "hp_matched_fit": {
+        "lambda_hp": 18500.0205,
+        "fit_l2": 331.88214341,
+        "fit_linf": 74.56002173,
+        "relative_fit_error": 0.35812126,
+        "trend_rmse": 3.19142805,
+        "kink_count": 298,
+        "objective": 95273.31774108,
+        "kkt_max_violation": 0.99994152,
+        "kink_precision": 0.01342282,
+        "kink_recall": 1.0
+      }
+    },
+    {
+      "lambda": 50.0,
+      "l1": {
+        "fit_l2": 315.4120842,
+        "fit_linf": 73.61733575,
+        "relative_fit_error": 0.34034906,
+        "trend_rmse": 5.57469633,
+        "kink_count": 39,
+        "objective": 52527.93543649,
+        "kkt_max_violation": 0.00012983,
+        "kink_precision": 0.05128205,
+        "kink_recall": 0.5
+      },
+      "runtime_l1_s": 0.570477,
+      "admm_iterations": 1150,
+      "hp_same_lambda": {
+        "fit_l2": 317.44159603,
+        "fit_linf": 73.90445803,
+        "relative_fit_error": 0.34253902,
+        "trend_rmse": 5.27325423,
+        "kink_count": 298,
+        "objective": 53817.161442,
+        "kkt_max_violation": 1.14435261,
+        "kink_precision": 0.01342282,
+        "kink_recall": 1.0
+      },
+      "hp_matched_fit": {
+        "lambda_hp": 35.3287,
+        "fit_l2": 315.4120842,
+        "fit_linf": 73.68649927,
+        "relative_fit_error": 0.34034906,
+        "trend_rmse": 5.47643654,
+        "kink_count": 298,
+        "objective": 52800.55241559,
+        "kkt_max_violation": 1.80016897,
+        "kink_precision": 0.01342282,
+        "kink_recall": 1.0
+      }
+    }
+  ]
+}

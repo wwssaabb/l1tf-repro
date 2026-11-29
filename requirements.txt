@@ -1,0 +1,12 @@
+# Core (required) - only these two are needed to run the project
+numpy>=1.24
+pandas>=2.0
+
+# Stock data acquisition (for `python -m l1tf.cli screen`)
+akshare>=1.20
+
+# Optional: running tests (standard library unittest works without pytest)
+pytest>=7.0
+
+# Optional: independent high-accuracy cross-check of the solver
+# cvxpy>=1.4

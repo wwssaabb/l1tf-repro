@@ -1,0 +1,75 @@
+/* Design tokens — Industrial / utilitarian data laboratory.
+   Deep ink base, warm off-white text, single amber accent for kinks. */
+:root {
+  /* Native form controls (select/option) are rendered by the OS and ignore
+     inherited CSS colors. color-scheme makes them follow the theme. */
+  color-scheme: dark;
+
+  /* semantic colors */
+  --color-bg: #111110;
+  --color-surface: #1a1917;
+  --color-surface-raised: #22201d;
+  --color-text: #f2ede4;
+  --color-muted: #a39d92;
+  --color-faint: #6e695f;
+  --color-accent: #f0842a;
+  --color-accent-soft: rgba(240, 132, 42, 0.14);
+  --color-teal: #3fbf9b;
+  --color-blue: #5a9fe0;
+  --color-red: #d45d55;
+  --color-border: rgba(242, 237, 228, 0.11);
+  --color-border-strong: rgba(242, 237, 228, 0.22);
+  --color-grid: rgba(242, 237, 228, 0.06);
+
+  /* typography */
+  --font-display: 'Archivo Black', 'Noto Sans SC', sans-serif;
+  --font-body: 'Noto Sans SC', 'IBM Plex Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --text-xs: 11px;
+  --text-sm: 12px;
+  --text-base: 14px;
+  --text-lg: 18px;
+  --text-xl: 24px;
+  --text-2xl: 32px;
+  --text-hero: clamp(38px, 7vw, 74px);
+
+  /* spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* shape */
+  --radius-sm: 3px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+
+  /* motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 160ms;
+  --dur-base: 320ms;
+  --dur-slow: 640ms;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --color-bg: #f4f1ea;
+  --color-surface: #fffdf8;
+  --color-surface-raised: #ffffff;
+  --color-text: #1c1a17;
+  --color-muted: #666158;
+  --color-faint: #9a9488;
+  --color-accent: #c65f14;
+  --color-accent-soft: rgba(198, 95, 20, 0.10);
+  --color-teal: #1c8a6d;
+  --color-blue: #2f6fae;
+  --color-red: #b8413a;
+  --color-border: rgba(28, 26, 23, 0.12);
+  --color-border-strong: rgba(28, 26, 23, 0.26);
+  --color-grid: rgba(28, 26, 23, 0.07);
+}

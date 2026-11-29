@@ -1,0 +1,14 @@
+{
+  "dataset": {
+    "type": "csv",
+    "path": "data/sp500_demo.csv",
+    "y_col": "y",
+    "x_col": "x_true"
+  },
+  "lambdas": [0.1, 0.01, 0.001],
+  "solver": "admm",
+  "solver_config": {"max_iter": 2000, "check_every": 100},
+  "compare_hp": true,
+  "save_series": true,
+  "output_dir": "outputs/sp500"
+}

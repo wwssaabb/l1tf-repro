@@ -1,0 +1,28 @@
+{
+  "hp_fit_error_bound": {
+    "passed": true,
+    "details": [
+      true,
+      true,
+      true
+    ]
+  },
+  "l1_max_fit_error_bound": {
+    "passed": true,
+    "observed": 57.828416580624,
+    "bound": 800.0
+  },
+  "finite_convergence_to_affine": {
+    "passed": true,
+    "lambda_max": 3746.3770372520626,
+    "max_abs_diff": 0.0019735422894555654
+  },
+  "affine_equivariance": {
+    "passed": true,
+    "max_abs_diff": 6.821210263296962e-12
+  },
+  "piecewise_linearity": {
+    "passed": true,
+    "fraction_zero_second_differences": 0.9545454545454546
+  }
+}

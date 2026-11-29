@@ -1,0 +1,31 @@
+# ============ Python ============
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# ============ Node / frontend ============
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+frontend/smoke-shots/
+
+# ============ 大体积缓存 / 运行产物 ============
+# 股票行情缓存（68 MB，12h 过期，可重新拉取）
+data/stock_cache/
+# 实验与扫描产物（77 MB，可由 CLI 重跑生成）
+outputs/
+
+# ============ 环境 / 编辑器 / 系统 ============
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
